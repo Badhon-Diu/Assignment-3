@@ -116,7 +116,6 @@ Users (1) ────────< (M) Bookings (M) >──────── (
 | ------------- | ------------------------------ |
 | `README.md`   | Project documentation          |
 | `queries.sql` | All SQL queries with solutions |
-| `ERD Link`    | Entity Relationship Diagram    |
 
 ---
 
